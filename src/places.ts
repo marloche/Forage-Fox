@@ -175,7 +175,7 @@ export const PLACES: Place[] = [
     hours: { slots: [{ days: [2, 3, 4, 5, 6], open: '10:30', close: '18:00' }] },
     when: 'Tuesday to Saturday, 10:30 AM to 6 PM',
     sells: [{ kind: 'Meat', label: 'Grass-fed beef' }],
-    note: 'A butcher that also sells tallow. Not all of its beef is grass-fed, so ask.',
+    note: 'A butcher that also sells tallow. Some of its beef is finished on grain, so ask for Providence Cattle.',
     phone: '561-409-4783',
     website: 'https://beauregardsfinemeats.com/',
     source: 'https://beauregardsfinemeats.com/meat/',
